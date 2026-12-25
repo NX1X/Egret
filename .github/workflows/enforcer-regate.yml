@@ -55,7 +55,7 @@ jobs:
     container:
       # Digest-pinned; Renovate maintains. Bumped to Go 1.26 to match the rest of
       # the repo (go.mod go1.26.10).
-      image: golang:1.26.10-bookworm@sha256:23ce71337b726608afb1bc00986e630a05034a87a87ea1fc2cd1ae5cf33387eb
+      image: golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34
       options: --privileged
     continue-on-error: true # informative until the expected outcome is confirmed
     steps:
